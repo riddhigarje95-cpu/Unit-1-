@@ -1,0 +1,54 @@
+ Unit1 
+compiler 
+interpreter
+assembler
+1)
+#include <stdio.h>
+int main ()
+{
+// Using \n for a new line and \t for an aligned tab spacing
+printf("Hello\n I am John\n");
+printf("This is line 3\t Write something here\n");
+// Printing special characters that usually delimit strings
+printf("John said, \"Hello All!\"\n");
+printf("You can give any file path as string….File path: C:\\Program
+Files\\Folder_Name\n");
+return 0;
+}
+Output:
+Hello
+I am John
+This is line 3 Write something here\n
+John said, Hello All!
+You can give any file path as string….File path: C:\Pro
+
+Unit1
+2)
+#include <stdio.h>
+int main()
+{
+int myNum = 15;
+int myOtherNumber = 23;
+// Assign the value of myOtherNumber (23) to myNum variable
+myNum = myOtherNumber;
+// myNum variable value is now 23 (before it was 15)
+printf("%d", myNum);
+return 0;
+}
+Output – 23
+28
+
+Unit 1
+3)
+#include <stdio.h>
+int main()
+{
+int myNum = 15;
+int myOtherNumber = 23;
+// Assign the value of myOtherNumber (23) to myNum variable
+myNum = myOtherNumber;
+// myNum variable value is now 23 (before it was 15)
+printf("%d\t%d", myNum, myOtherNumber);
+return 0;
+}
+Output – 23 23
